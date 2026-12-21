@@ -1,6 +1,6 @@
 # Origin Fuel – modern fuel system for FiveM (ESX)
 
-![Origin Fuel](docs/preview.jpg)
+![Origin Fuel](preview.jpg)
 
 **Ingyenes, nyílt forráskódú üzemanyagrendszer ESX Legacy szerverekhez, OFP+ hűségprogrammal és OriginOS telefon integrációval.**
 **Free, open-source fuel system for ESX Legacy servers with the OFP+ loyalty program and OriginOS phone integration.**
